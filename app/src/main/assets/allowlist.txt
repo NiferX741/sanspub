@@ -1,0 +1,2 @@
+# Suffixes supplémentaires à laisser passer, un domaine par ligne.
+# Play, YouTube, le compte Xiaomi et les mises à jour sont déjà protégés dans l'application.
